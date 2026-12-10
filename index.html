@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Post Analyzer</title>
+    <link rel="stylesheet" href="analyzer.css">
+</head>
+
+<body>
+    <header>
+        <h1>My Post Analyzer</h1>
+        <p>Explore and analyze posts with JavaScript!</p>
+    </header>
+    <main>
+        <section class="dashboard">
+            <div class="card">
+                <h2>Total Posts</h2>
+                <p id="totalPosts">Loading...</p>
+            </div>
+            <div class="card">
+                <h2>Long Titles</h2>
+                <P id="longTitles">Loading...</P>
+            </div>
+            <div class="card">
+                <h2>Found Post</h2>
+                <p id="foundPost">Loading...</p>
+            </div>
+            <div class="card">
+                <h2>Total ID Sum</h2>
+                <p id="totalIds">Loading...</p>
+            </div>
+        </section>
+        <section class="posts">
+            <h2>Post Details</h2>
+            <div class="post-controls">
+                <input type="search"id="postSearch" placeholder="Search post by titles...">
+                <select id="sortPosts">
+                    <option value="default">Default Order</option>
+                    <option value="low">post ID: Lowest to Highest</option>
+                    <option value="high">Post ID: Highest to Lowest</option>
+                    <option value="az">Title: A to Z</option>
+                </select>
+                <button id="clearSearchBtn">Clear Search</button>
+                <button id="loadMoreBtn">
+                    Load More Posts
+                </button>
+            </div>
+            <p id="searchCount">Showing all posts</p>
+            <div id="postDetails">
+                Fetching posts...
+            </div>
+        </section>
+    </main>
+    <div id="postModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModalBtn">x</button>
+            <h2>Post Details</h2>
+            <div id="modalDetails"></div>
+        </div>
+    </div>
+    <script src="analyzer.js"></script>
+</body> 
+</html>
